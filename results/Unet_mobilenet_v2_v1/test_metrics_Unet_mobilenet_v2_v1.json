@@ -1,0 +1,58 @@
+{
+  "experiment": "Unet_mobilenet_v2_v1",
+  "architecture": "Unet",
+  "backbone": "mobilenet_v2",
+  "n_test_images": 168,
+  "num_classes": 3,
+  "include_background": false,
+  "class_values": [
+    0,
+    1,
+    2
+  ],
+  "metrics": {
+    "pixel_accuracy": 0.7985894959958605,
+    "mIoU": 0.6463288598884297,
+    "mean_dice": 0.7822735538470997,
+    "mean_precision": 0.7941180399799785,
+    "mean_recall": 0.7736158119816882,
+    "iou_per_class": [
+      0.5447397710817896,
+      0.7403989345500924,
+      0.6538478740334067
+    ],
+    "dice_per_class": [
+      0.7052835452023163,
+      0.850838184110348,
+      0.7906989322286353
+    ],
+    "precision_per_class": [
+      0.7366908470502272,
+      0.8149293697582248,
+      0.8307339031314834
+    ],
+    "recall_per_class": [
+      0.6764447135708225,
+      0.8900574193216545,
+      0.7543453030525875
+    ]
+  },
+  "confusion_matrix": [
+    [
+      2013021,
+      717179,
+      245684
+    ],
+    [
+      421543,
+      4655108,
+      153470
+    ],
+    [
+      297954,
+      339997,
+      1958991
+    ]
+  ],
+  "confusion_matrix_axes": "rows=real, cols=pred"
+}

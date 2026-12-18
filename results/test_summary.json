@@ -1,0 +1,44 @@
+[
+  {
+    "experiment": "Unet_mobilenet_v2_v1",
+    "status": "ok",
+    "pixel_accuracy": 0.7985894959958605,
+    "mIoU": 0.6463288598884297,
+    "mean_dice": 0.7822735538470997
+  },
+  {
+    "experiment": "Unet_resnet34_v1",
+    "status": "ok",
+    "pixel_accuracy": 0.7975805120584218,
+    "mIoU": 0.6449655026811372,
+    "mean_dice": 0.7814839946494274
+  },
+  {
+    "experiment": "UnetPlusPlus_resnet50_v1",
+    "status": "ok",
+    "pixel_accuracy": 0.807321650286722,
+    "mIoU": 0.6665015934419908,
+    "mean_dice": 0.7976845747392343
+  },
+  {
+    "experiment": "FPN_resnet50_v1",
+    "status": "ok",
+    "pixel_accuracy": 0.8072271390390041,
+    "mIoU": 0.6603521045167039,
+    "mean_dice": 0.7930904772949456
+  },
+  {
+    "experiment": "DeepLabV3Plus_resnet101_v1",
+    "status": "ok",
+    "pixel_accuracy": 0.8019786637849832,
+    "mIoU": 0.6522397296254883,
+    "mean_dice": 0.7866584963826311
+  },
+  {
+    "experiment": "MAnet_efficientnet-b3_v1",
+    "status": "ok",
+    "pixel_accuracy": 0.8062117679555396,
+    "mIoU": 0.6589897892845298,
+    "mean_dice": 0.7918496078454824
+  }
+]

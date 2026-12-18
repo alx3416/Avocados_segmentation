@@ -1,0 +1,35 @@
+Evaluación TEST    : MAnet_efficientnet-b3_v1
+Arquitectura       : MAnet
+Backbone           : efficientnet-b3
+Imágenes de test   : 168
+NUM_CLASSES        : 3
+INCLUDE_BACKGROUND : False
+Valores de clase   : [0, 1, 2]
+Device             : cuda
+
+==================================================
+MÉTRICAS GLOBALES
+==================================================
+  Pixel Accuracy  : 0.806212
+  mIoU            : 0.658990
+  Mean Dice (F1)  : 0.791850
+  Mean Precision  : 0.800410
+  Mean Recall     : 0.785362
+
+==================================================
+MÉTRICAS POR CLASE
+==================================================
+       Clase       IoU      Dice      Prec    Recall
+  --------------------------------------------------
+       val 0    0.5591    0.7172    0.7517    0.6857
+       val 1    0.7446    0.8536    0.8241    0.8852
+       val 2    0.6733    0.8048    0.8255    0.7851
+
+==================================================
+MATRIZ DE CONFUSIÓN (píxeles)
+filas = clase real (referencia)  |  columnas = clase predicha
+==================================================
+                      pred 0        pred 1        pred 2
+        real 0       2040691        692693        242500
+        real 1        411611       4629890        188620
+        real 2        262613        295447       2038882

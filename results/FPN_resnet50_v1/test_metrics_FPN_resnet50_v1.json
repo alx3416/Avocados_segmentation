@@ -1,0 +1,58 @@
+{
+  "experiment": "FPN_resnet50_v1",
+  "architecture": "FPN",
+  "backbone": "resnet50",
+  "n_test_images": 168,
+  "num_classes": 3,
+  "include_background": false,
+  "class_values": [
+    0,
+    1,
+    2
+  ],
+  "metrics": {
+    "pixel_accuracy": 0.8072271390390041,
+    "mIoU": 0.6603521045167039,
+    "mean_dice": 0.7930904772949456,
+    "mean_precision": 0.8003143145446839,
+    "mean_recall": 0.787397483167215,
+    "iou_per_class": [
+      0.5676176128537451,
+      0.7458014006679061,
+      0.6676373000284603
+    ],
+    "dice_per_class": [
+      0.7241786621935619,
+      0.8543943204336742,
+      0.8006984492576008
+    ],
+    "precision_per_class": [
+      0.7531302189973837,
+      0.8287229809798016,
+      0.8190897436568666
+    ],
+    "recall_per_class": [
+      0.6973705964345361,
+      0.8817069433001629,
+      0.783114909766946
+    ]
+  },
+  "confusion_matrix": [
+    [
+      2075294,
+      634511,
+      266079
+    ],
+    [
+      435587,
+      4611434,
+      183100
+    ],
+    [
+      244677,
+      318561,
+      2033704
+    ]
+  ],
+  "confusion_matrix_axes": "rows=real, cols=pred"
+}

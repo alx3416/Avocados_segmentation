@@ -1,0 +1,35 @@
+Evaluación TEST    : Unet_mobilenet_v2_v1
+Arquitectura       : Unet
+Backbone           : mobilenet_v2
+Imágenes de test   : 168
+NUM_CLASSES        : 3
+INCLUDE_BACKGROUND : False
+Valores de clase   : [0, 1, 2]
+Device             : cuda
+
+==================================================
+MÉTRICAS GLOBALES
+==================================================
+  Pixel Accuracy  : 0.798589
+  mIoU            : 0.646329
+  Mean Dice (F1)  : 0.782274
+  Mean Precision  : 0.794118
+  Mean Recall     : 0.773616
+
+==================================================
+MÉTRICAS POR CLASE
+==================================================
+       Clase       IoU      Dice      Prec    Recall
+  --------------------------------------------------
+       val 0    0.5447    0.7053    0.7367    0.6764
+       val 1    0.7404    0.8508    0.8149    0.8901
+       val 2    0.6538    0.7907    0.8307    0.7543
+
+==================================================
+MATRIZ DE CONFUSIÓN (píxeles)
+filas = clase real (referencia)  |  columnas = clase predicha
+==================================================
+                      pred 0        pred 1        pred 2
+        real 0       2013021        717179        245684
+        real 1        421543       4655108        153470
+        real 2        297954        339997       1958991

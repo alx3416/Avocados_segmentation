@@ -1,0 +1,35 @@
+Evaluación TEST    : FPN_resnet50_v1
+Arquitectura       : FPN
+Backbone           : resnet50
+Imágenes de test   : 168
+NUM_CLASSES        : 3
+INCLUDE_BACKGROUND : False
+Valores de clase   : [0, 1, 2]
+Device             : cuda
+
+==================================================
+MÉTRICAS GLOBALES
+==================================================
+  Pixel Accuracy  : 0.807227
+  mIoU            : 0.660352
+  Mean Dice (F1)  : 0.793090
+  Mean Precision  : 0.800314
+  Mean Recall     : 0.787397
+
+==================================================
+MÉTRICAS POR CLASE
+==================================================
+       Clase       IoU      Dice      Prec    Recall
+  --------------------------------------------------
+       val 0    0.5676    0.7242    0.7531    0.6974
+       val 1    0.7458    0.8544    0.8287    0.8817
+       val 2    0.6676    0.8007    0.8191    0.7831
+
+==================================================
+MATRIZ DE CONFUSIÓN (píxeles)
+filas = clase real (referencia)  |  columnas = clase predicha
+==================================================
+                      pred 0        pred 1        pred 2
+        real 0       2075294        634511        266079
+        real 1        435587       4611434        183100
+        real 2        244677        318561       2033704

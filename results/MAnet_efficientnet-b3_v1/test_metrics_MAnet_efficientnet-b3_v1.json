@@ -1,0 +1,58 @@
+{
+  "experiment": "MAnet_efficientnet-b3_v1",
+  "architecture": "MAnet",
+  "backbone": "efficientnet-b3",
+  "n_test_images": 168,
+  "num_classes": 3,
+  "include_background": false,
+  "class_values": [
+    0,
+    1,
+    2
+  ],
+  "metrics": {
+    "pixel_accuracy": 0.8062117679555396,
+    "mIoU": 0.6589897892845298,
+    "mean_dice": 0.7918496078454824,
+    "mean_precision": 0.8004098713486855,
+    "mean_recall": 0.78536243931461,
+    "iou_per_class": [
+      0.5590768821086922,
+      0.744563472006079,
+      0.6733290137388183
+    ],
+    "dice_per_class": [
+      0.7171896248663839,
+      0.8535814075596838,
+      0.8047777911103797
+    ],
+    "precision_per_class": [
+      0.7516592600504961,
+      0.8241127227871676,
+      0.8254576312083926
+    ],
+    "recall_per_class": [
+      0.6857427910496489,
+      0.8852357335518607,
+      0.7851087933423204
+    ]
+  },
+  "confusion_matrix": [
+    [
+      2040691,
+      692693,
+      242500
+    ],
+    [
+      411611,
+      4629890,
+      188620
+    ],
+    [
+      262613,
+      295447,
+      2038882
+    ]
+  ],
+  "confusion_matrix_axes": "rows=real, cols=pred"
+}

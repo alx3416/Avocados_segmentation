@@ -1,0 +1,58 @@
+{
+  "experiment": "Unet_resnet34_v1",
+  "architecture": "Unet",
+  "backbone": "resnet34",
+  "n_test_images": 168,
+  "num_classes": 3,
+  "include_background": false,
+  "class_values": [
+    0,
+    1,
+    2
+  ],
+  "metrics": {
+    "pixel_accuracy": 0.7975805120584218,
+    "mIoU": 0.6449655026811372,
+    "mean_dice": 0.7814839946494274,
+    "mean_precision": 0.8003215333347052,
+    "mean_recall": 0.7695706585920385,
+    "iou_per_class": [
+      0.5444379020054947,
+      0.7303936384309105,
+      0.6600649676070064
+    ],
+    "dice_per_class": [
+      0.7050304855877044,
+      0.8441936241666009,
+      0.7952278741939768
+    ],
+    "precision_per_class": [
+      0.7680738545883777,
+      0.7937616491579594,
+      0.8391290962577785
+    ],
+    "recall_per_class": [
+      0.6515512701435922,
+      0.9014688187902328,
+      0.7556918868422909
+    ]
+  },
+  "confusion_matrix": [
+    [
+      1938941,
+      813804,
+      223139
+    ],
+    [
+      362237,
+      4714791,
+      153093
+    ],
+    [
+      223242,
+      411212,
+      1962488
+    ]
+  ],
+  "confusion_matrix_axes": "rows=real, cols=pred"
+}

@@ -1,0 +1,58 @@
+{
+  "experiment": "DeepLabV3Plus_resnet101_v1",
+  "architecture": "DeepLabV3Plus",
+  "backbone": "resnet101",
+  "n_test_images": 168,
+  "num_classes": 3,
+  "include_background": false,
+  "class_values": [
+    0,
+    1,
+    2
+  ],
+  "metrics": {
+    "pixel_accuracy": 0.8019786637849832,
+    "mIoU": 0.6522397296254883,
+    "mean_dice": 0.7866584963826311,
+    "mean_precision": 0.8016399545292116,
+    "mean_recall": 0.7770196903307639,
+    "iou_per_class": [
+      0.5455063587424033,
+      0.7359666026017637,
+      0.6752462275322978
+    ],
+    "dice_per_class": [
+      0.7059257383920287,
+      0.8479041031074454,
+      0.8061456476484193
+    ],
+    "precision_per_class": [
+      0.7674383274452852,
+      0.8037537897603658,
+      0.8337277463819838
+    ],
+    "recall_per_class": [
+      0.6535422751693257,
+      0.8971866998870563,
+      0.7803300959359094
+    ]
+  },
+  "confusion_matrix": [
+    [
+      1944866,
+      796318,
+      234700
+    ],
+    [
+      368282,
+      4692395,
+      169444
+    ],
+    [
+      221083,
+      349387,
+      2026472
+    ]
+  ],
+  "confusion_matrix_axes": "rows=real, cols=pred"
+}
